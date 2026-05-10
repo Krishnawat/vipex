@@ -9,14 +9,14 @@ function Logo() {
     >
       <Image
         src="/logo.png"
-        alt="Next Store"
+        alt="VIPEX"
         width={32}
         height={32}
         className="shrink-0"
         unoptimized
       />
       <span className="font-bold text-lg bg-gradient-to-r from-primary via-blue-600 to-blue-700 dark:from-primary dark:via-blue-400 dark:to-blue-500 bg-clip-text text-transparent">
-        Next Store
+        VIPEX
       </span>
     </Link>
   );

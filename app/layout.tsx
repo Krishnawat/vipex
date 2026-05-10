@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://store-next-beta.vercel.app"),
   title: {
     default:
-      "Next Store – Modern E-commerce Platform | Shop Online with Fast Checkout",
+      "VIPEX - Multi Vendor Marketplace | Shop Online with Fast Checkout",
     template: "%s | Next Store",
   },
   description:
@@ -44,8 +44,8 @@ export const metadata: Metadata = {
   ],
   authors: [
     {
-      name: "Arnob Mahmud",
-      url: "https://www.arnobmahmud.com/",
+      name: "Aditya&Soni",
+      url: "",
     },
   ],
   creator: "Arnob Mahmud",

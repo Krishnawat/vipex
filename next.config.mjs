@@ -11,6 +11,10 @@ const nextConfig = {
         hostname: "*.public.blob.vercel-storage.com",
       },
       {
+        protocol: 'https',
+        hostname: 'picsum.photos',
+      },
+      {
         protocol: "https",
         hostname: "img.clerk.com",
       },
